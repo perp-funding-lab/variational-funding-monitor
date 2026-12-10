@@ -3,14 +3,36 @@
   {
    "interval_seconds": 86400,
    "last": {
+    "annualized_long_rate": "0.1562",
+    "annualized_short_rate": "0.1562",
+    "interval_long_rate": "0.0004338",
+    "interval_short_rate": "0.0004338"
+   },
+   "long_oi": "1353786.825144000000000",
+   "mark_price": "23.404",
+   "name": "Swap on Volatility Index",
+   "next": {
+    "annualized_long_rate": "0.02746",
+    "annualized_short_rate": "0.02746",
+    "interval_long_rate": "0.00007627",
+    "interval_short_rate": "0.00007627"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "112010.674869000000000",
+   "ticker": "VXI-SWAP",
+   "volume_24h": "55373.182061"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
     "annualized_long_rate": "0.04910",
     "annualized_short_rate": "0.02910",
     "interval_long_rate": "0.0001364",
     "interval_short_rate": "0.00008083"
    },
-   "long_oi": "2421459.59100333000000",
-   "mark_price": "49209.5",
-   "name": "Swap on US30 Spot",
+   "long_oi": "927779.7279300000000",
+   "mark_price": "3236.9",
+   "name": "Swap on Taiwan Index",
    "next": {
     "annualized_long_rate": "0.04910",
     "annualized_short_rate": "0.02910",
@@ -18,9 +40,31 @@
     "interval_short_rate": "0.00008083"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "4404413.48843574000000",
-   "ticker": "US30-SWAP",
-   "volume_24h": "199347268.205027"
+   "short_oi": "934822.6540290000000",
+   "ticker": "TWI-SWAP",
+   "volume_24h": "4814595.781223"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.1687",
+    "annualized_short_rate": "0.01536",
+    "interval_long_rate": "0.0004687",
+    "interval_short_rate": "0.00004266"
+   },
+   "long_oi": "4356423.834672000000000",
+   "mark_price": "43.7706",
+   "name": "Swap on Silver Spot",
+   "next": {
+    "annualized_long_rate": "0.05136",
+    "annualized_short_rate": "0.007929",
+    "interval_long_rate": "0.0001427",
+    "interval_short_rate": "0.00002203"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "523429.081224000000000",
+   "ticker": "XAG-SWAP",
+   "volume_24h": "16793820.367587"
   },
   {
    "interval_seconds": 86400,
@@ -30,19 +74,19 @@
     "interval_long_rate": "-0.0009165",
     "interval_short_rate": "-0.0009165"
    },
-   "long_oi": "1467715.532119000000000",
-   "mark_price": "88.882",
+   "long_oi": "1466318.955955000000000",
+   "mark_price": "88.826",
    "name": "Swap on Brent Crude Oil",
    "next": {
-    "annualized_long_rate": "-0.2767",
-    "annualized_short_rate": "-0.2767",
-    "interval_long_rate": "-0.0007685",
-    "interval_short_rate": "-0.0007685"
+    "annualized_long_rate": "-0.2769",
+    "annualized_short_rate": "-0.2769",
+    "interval_long_rate": "-0.0007690",
+    "interval_short_rate": "-0.0007690"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "906963.278231400000000",
+   "short_oi": "907635.144602200000000",
    "ticker": "UKOIL-SWAP",
-   "volume_24h": "8625545.600985"
+   "volume_24h": "8444135.677641"
   },
   {
    "interval_seconds": 86400,
@@ -52,9 +96,9 @@
     "interval_long_rate": "0.0001364",
     "interval_short_rate": "0.00008083"
    },
-   "long_oi": "926146.0606200000000",
-   "mark_price": "3231.5",
-   "name": "Swap on Taiwan Index",
+   "long_oi": "1575901.81954920000000",
+   "mark_price": "2659.55",
+   "name": "Swap on US2K Spot",
    "next": {
     "annualized_long_rate": "0.04910",
     "annualized_short_rate": "0.02910",
@@ -62,9 +106,207 @@
     "interval_short_rate": "0.00008083"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "933176.5852860000000",
-   "ticker": "TWI-SWAP",
-   "volume_24h": "4818201.515664"
+   "short_oi": "1822997.83132170000000",
+   "ticker": "US2K-SWAP",
+   "volume_24h": "36400876.843556"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.03925",
+    "annualized_short_rate": "0.03925",
+    "interval_long_rate": "0.0001090",
+    "interval_short_rate": "0.0001090"
+   },
+   "long_oi": "328594.6289600000000000",
+   "mark_price": "5.5359",
+   "name": "Swap on Copper Spot",
+   "next": {
+    "annualized_long_rate": "0.03954",
+    "annualized_short_rate": "0.03954",
+    "interval_long_rate": "0.0001098",
+    "interval_short_rate": "0.0001098"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "122534.9356400000000000",
+   "ticker": "COPP-SWAP",
+   "volume_24h": "1579346.400519"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "long_oi": "12798671.95639910000000",
+   "mark_price": "7065.41",
+   "name": "Swap on US 500",
+   "next": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "6606570.13042960000000",
+   "ticker": "US500-SWAP",
+   "volume_24h": "58312545.908228"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "long_oi": "2366175.49109133000000",
+   "mark_price": "49256.67",
+   "name": "Swap on US30 Spot",
+   "next": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "4338865.28298459000000",
+   "ticker": "US30-SWAP",
+   "volume_24h": "198397301.489389"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.006794",
+    "annualized_short_rate": "0.006794",
+    "interval_long_rate": "0.00001887",
+    "interval_short_rate": "0.00001887"
+   },
+   "long_oi": "181900.6210950000000000",
+   "mark_price": "2.4735",
+   "name": "Swap on Gasoline",
+   "next": {
+    "annualized_long_rate": "0.01033",
+    "annualized_short_rate": "0.01033",
+    "interval_long_rate": "0.00002870",
+    "interval_short_rate": "0.00002870"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "34851.8376150000000000",
+   "ticker": "GASOL-SWAP",
+   "volume_24h": "3847556.145256"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.1710",
+    "annualized_short_rate": "0.06848",
+    "interval_long_rate": "0.0004751",
+    "interval_short_rate": "0.0001902"
+   },
+   "long_oi": "20720907.23643320000000",
+   "mark_price": "3696.81",
+   "name": "Swap on Gold Spot",
+   "next": {
+    "annualized_long_rate": "0.05772",
+    "annualized_short_rate": "0.02545",
+    "interval_long_rate": "0.0001603",
+    "interval_short_rate": "0.00007069"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "9829223.91463350000000",
+   "ticker": "XAU-SWAP",
+   "volume_24h": "100261584.991592"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "-0.1330",
+    "annualized_short_rate": "-0.1330",
+    "interval_long_rate": "-0.0003694",
+    "interval_short_rate": "-0.0003694"
+   },
+   "long_oi": "801877.649520400000000",
+   "mark_price": "81.124",
+   "name": "Swap on WTI Crude Oil",
+   "next": {
+    "annualized_long_rate": "-0.1263",
+    "annualized_short_rate": "-0.1263",
+    "interval_long_rate": "-0.0003508",
+    "interval_short_rate": "-0.0003508"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "546065.641066000000000",
+   "ticker": "USOIL-SWAP",
+   "volume_24h": "5914704.523562"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "long_oi": "37425.17966607000000",
+   "mark_price": "16297.83",
+   "name": "Swap on FANG+ Index",
+   "next": {
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "57757.60267389",
+   "ticker": "USFNG-SWAP",
+   "volume_24h": "694484.736885"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "-0.03160",
+    "annualized_short_rate": "-0.03160",
+    "interval_long_rate": "-0.00008777",
+    "interval_short_rate": "-0.00008777"
+   },
+   "long_oi": "170630.6644400000000000",
+   "mark_price": "3.3334",
+   "name": "Swap on Heating Oil",
+   "next": {
+    "annualized_long_rate": "-0.02743",
+    "annualized_short_rate": "-0.02743",
+    "interval_long_rate": "-0.00007620",
+    "interval_short_rate": "-0.00007620"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "16499.2582550000000000",
+   "ticker": "HOIL-SWAP",
+   "volume_24h": "9585842.817818"
+  },
+  {
+   "interval_seconds": 86400,
+   "last": {
+    "annualized_long_rate": "-0.01242",
+    "annualized_short_rate": "-0.01242",
+    "interval_long_rate": "-0.00003450",
+    "interval_short_rate": "-0.00003450"
+   },
+   "long_oi": "903267.42199200000000",
+   "mark_price": "105.389",
+   "name": "Swap on Dollar Index",
+   "next": {
+    "annualized_long_rate": "-0.009394",
+    "annualized_short_rate": "-0.009394",
+    "interval_long_rate": "-0.00002609",
+    "interval_short_rate": "-0.00002609"
+   },
+   "next_timestamp": 1796940300,
+   "short_oi": "2693585.29541400000000",
+   "ticker": "DXI-SWAP",
+   "volume_24h": "11732484.294851"
   },
   {
    "interval_seconds": 86400,
@@ -91,46 +333,24 @@
   {
    "interval_seconds": 86400,
    "last": {
-    "annualized_long_rate": "-0.1330",
-    "annualized_short_rate": "-0.1330",
-    "interval_long_rate": "-0.0003694",
-    "interval_short_rate": "-0.0003694"
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
    },
-   "long_oi": "799689.061602800000000",
-   "mark_price": "81.188",
-   "name": "Swap on WTI Crude Oil",
+   "long_oi": "31111028.8042668000000",
+   "mark_price": "26103.38",
+   "name": "Swap on US Non-Financial 100",
    "next": {
-    "annualized_long_rate": "-0.1262",
-    "annualized_short_rate": "-0.1262",
-    "interval_long_rate": "-0.0003506",
-    "interval_short_rate": "-0.0003506"
+    "annualized_long_rate": "0.04910",
+    "annualized_short_rate": "0.02910",
+    "interval_long_rate": "0.0001364",
+    "interval_short_rate": "0.00008083"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "547104.701338000000000",
-   "ticker": "USOIL-SWAP",
-   "volume_24h": "5913190.105228"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.03925",
-    "annualized_short_rate": "0.03925",
-    "interval_long_rate": "0.0001090",
-    "interval_short_rate": "0.0001090"
-   },
-   "long_oi": "327960.8848530000000000",
-   "mark_price": "5.5323",
-   "name": "Swap on Copper Spot",
-   "next": {
-    "annualized_long_rate": "0.03956",
-    "annualized_short_rate": "0.03956",
-    "interval_long_rate": "0.0001099",
-    "interval_short_rate": "0.0001099"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "122466.3121800000000000",
-   "ticker": "COPP-SWAP",
-   "volume_24h": "1578896.366885"
+   "short_oi": "17789658.5835336000000",
+   "ticker": "US100-SWAP",
+   "volume_24h": "1704749875.326935"
   },
   {
    "interval_seconds": 86400,
@@ -140,9 +360,9 @@
     "interval_long_rate": "0.0001364",
     "interval_short_rate": "0.00008083"
    },
-   "long_oi": "39997.32507147000000",
-   "mark_price": "16300.23",
-   "name": "Swap on FANG+ Index",
+   "long_oi": "366400.13989448000000",
+   "mark_price": "12754.71",
+   "name": "Swap on China Index",
    "next": {
     "annualized_long_rate": "0.04910",
     "annualized_short_rate": "0.02910",
@@ -150,119 +370,9 @@
     "interval_short_rate": "0.00008083"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "57766.10799309",
-   "ticker": "USFNG-SWAP",
-   "volume_24h": "698656.204049"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "long_oi": "12878353.09560660000000",
-   "mark_price": "7053.66",
-   "name": "Swap on US 500",
-   "next": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "6728873.78274720000000",
-   "ticker": "US500-SWAP",
-   "volume_24h": "58465162.410365"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.1687",
-    "annualized_short_rate": "0.01536",
-    "interval_long_rate": "0.0004687",
-    "interval_short_rate": "0.00004266"
-   },
-   "long_oi": "4362247.1910920000000000",
-   "mark_price": "43.74330000000001",
-   "name": "Swap on Silver Spot",
-   "next": {
-    "annualized_long_rate": "0.05136",
-    "annualized_short_rate": "0.007929",
-    "interval_long_rate": "0.0001427",
-    "interval_short_rate": "0.00002203"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "525356.6980312000000000",
-   "ticker": "XAG-SWAP",
-   "volume_24h": "16821321.718653"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.1710",
-    "annualized_short_rate": "0.06848",
-    "interval_long_rate": "0.0004751",
-    "interval_short_rate": "0.0001902"
-   },
-   "long_oi": "20557989.01045360000000",
-   "mark_price": "3697.64",
-   "name": "Swap on Gold Spot",
-   "next": {
-    "annualized_long_rate": "0.05772",
-    "annualized_short_rate": "0.02545",
-    "interval_long_rate": "0.0001603",
-    "interval_short_rate": "0.00007069"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "9826734.70561600000000",
-   "ticker": "XAU-SWAP",
-   "volume_24h": "100496046.152142"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.1562",
-    "annualized_short_rate": "0.1562",
-    "interval_long_rate": "0.0004338",
-    "interval_short_rate": "0.0004338"
-   },
-   "long_oi": "1367890.577560000000000",
-   "mark_price": "23.665",
-   "name": "Swap on Volatility Index",
-   "next": {
-    "annualized_long_rate": "0.02715",
-    "annualized_short_rate": "0.02715",
-    "interval_long_rate": "0.00007543",
-    "interval_short_rate": "0.00007543"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "113177.602185000000000",
-   "ticker": "VXI-SWAP",
-   "volume_24h": "55373.182061"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "-0.03160",
-    "annualized_short_rate": "-0.03160",
-    "interval_long_rate": "-0.00008777",
-    "interval_short_rate": "-0.00008777"
-   },
-   "long_oi": "170615.3084480000000000",
-   "mark_price": "3.3332",
-   "name": "Swap on Heating Oil",
-   "next": {
-    "annualized_long_rate": "-0.02743",
-    "annualized_short_rate": "-0.02743",
-    "interval_long_rate": "-0.00007620",
-    "interval_short_rate": "-0.00007620"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "16522.8390600000000000",
-   "ticker": "HOIL-SWAP",
-   "volume_24h": "9580260.271716"
+   "short_oi": "127093.23321749000000",
+   "ticker": "CNA50-SWAP",
+   "volume_24h": "1980898.690993"
   },
   {
    "interval_seconds": 86400,
@@ -272,8 +382,8 @@
     "interval_long_rate": "0.0001364",
     "interval_short_rate": "0.00008083"
    },
-   "long_oi": "271636.54190150000000",
-   "mark_price": "3531.65",
+   "long_oi": "254536.55290880000000",
+   "mark_price": "3536.15",
    "name": "Swap on US MidCap Spot",
    "next": {
     "annualized_long_rate": "0.04910",
@@ -282,9 +392,9 @@
     "interval_short_rate": "0.00008083"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "379766.97704250000000",
+   "short_oi": "371643.81727820000000",
    "ticker": "US400-SWAP",
-   "volume_24h": "4006313.523876"
+   "volume_24h": "4046906.150515"
   },
   {
    "interval_seconds": 86400,
@@ -294,8 +404,8 @@
     "interval_long_rate": "0.0001956",
     "interval_short_rate": "0.00002708"
    },
-   "long_oi": "1156364.43209400000000000",
-   "mark_price": "1.07645",
+   "long_oi": "1156147.72431860000000000",
+   "mark_price": "1.07631",
    "name": "Swap on Euros",
    "next": {
     "annualized_long_rate": "0.02440",
@@ -304,120 +414,10 @@
     "interval_short_rate": "0.00001129"
    },
    "next_timestamp": 1796940300,
-   "short_oi": "416943.52249960000000000",
+   "short_oi": "416843.58997840000000000",
    "ticker": "EURUSD-SWAP",
-   "volume_24h": "20047181.909131"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "long_oi": "366181.81664008000000",
-   "mark_price": "12747.07",
-   "name": "Swap on China Index",
-   "next": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "127017.50342029000000",
-   "ticker": "CNA50-SWAP",
-   "volume_24h": "1981794.277828"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "long_oi": "23119581.49975947000000",
-   "mark_price": "26044.88",
-   "name": "Swap on US Non-Financial 100",
-   "next": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "22210353.34111854000000",
-   "ticker": "US100-SWAP",
-   "volume_24h": "1685672810.301825"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "long_oi": "1576335.06811360000000",
-   "mark_price": "2654.92",
-   "name": "Swap on US2K Spot",
-   "next": {
-    "annualized_long_rate": "0.04910",
-    "annualized_short_rate": "0.02910",
-    "interval_long_rate": "0.0001364",
-    "interval_short_rate": "0.00008083"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "1916030.43606320000000",
-   "ticker": "US2K-SWAP",
-   "volume_24h": "36438434.702146"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "-0.01242",
-    "annualized_short_rate": "-0.01242",
-    "interval_long_rate": "-0.00003450",
-    "interval_short_rate": "-0.00003450"
-   },
-   "long_oi": "903269.01473900000000",
-   "mark_price": "105.37",
-   "name": "Swap on Dollar Index",
-   "next": {
-    "annualized_long_rate": "-0.009395",
-    "annualized_short_rate": "-0.009395",
-    "interval_long_rate": "-0.00002610",
-    "interval_short_rate": "-0.00002610"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "2667178.64131300000000",
-   "ticker": "DXI-SWAP",
-   "volume_24h": "12183826.213543"
-  },
-  {
-   "interval_seconds": 86400,
-   "last": {
-    "annualized_long_rate": "0.006794",
-    "annualized_short_rate": "0.006794",
-    "interval_long_rate": "0.00001887",
-    "interval_short_rate": "0.00001887"
-   },
-   "long_oi": "182804.2698500000000000",
-   "mark_price": "2.4746",
-   "name": "Swap on Gasoline",
-   "next": {
-    "annualized_long_rate": "0.01033",
-    "annualized_short_rate": "0.01033",
-    "interval_long_rate": "0.00002869",
-    "interval_short_rate": "0.00002869"
-   },
-   "next_timestamp": 1796940300,
-   "short_oi": "35690.0917220000000000",
-   "ticker": "GASOL-SWAP",
-   "volume_24h": "3851077.316772"
+   "volume_24h": "19736654.222565"
   }
  ],
- "snap_ts": "2026-12-10T20:28:51Z"
+ "snap_ts": "2026-12-10T20:38:52Z"
 }
